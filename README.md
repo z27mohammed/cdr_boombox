@@ -143,6 +143,7 @@ Discord: https://discord.gg/N7MJxzhPAS (#support, #bug-reports). English, Italia
 
 **Want bands on your streets?** [Busking Pro](https://cedarscripts.gumroad.com/l/cdr-busking-pro) (€7.99) adds bands, six hand-made songs, player levels and a leaderboard. For a whole street of things to do: [Cedar Arcade](https://cedarscripts.gumroad.com/l/cdr-arcade) (€24.99), eight original games on cabinets. **[Play two of them](https://z27mohammed.github.io/cedar-demos/arcade/)** · [Activity Pack](https://cedarscripts.gumroad.com/l/cdr-activity-pack), both and two jobs, €49.99.
 
+- **Free:** [cdr_chess](https://github.com/z27mohammed/cdr_chess), chess at a table, others can watch live. **[Play it in your browser](https://z27mohammed.github.io/cedar-demos/chess/)**
 - **Free:** [cdr_chat](https://github.com/z27mohammed/cdr_chat), a chat theme with three looks and /me /do /ooc. **[Try it in your browser](https://z27mohammed.github.io/cedar-demos/chat/)**
 - **Free:** [cdr_hud](https://github.com/z27mohammed/cdr_hud), a clean HUD. **[Drive with it in your browser](https://z27mohammed.github.io/cedar-demos/hud/)**
 - **Free:** [cdr_deathscreen](https://github.com/z27mohammed/cdr_deathscreen), a death screen with medic call. **[Try it in your browser](https://z27mohammed.github.io/cedar-demos/deathscreen/)**
