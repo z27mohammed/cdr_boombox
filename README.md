@@ -141,7 +141,7 @@ Discord: https://discord.gg/N7MJxzhPAS (#support, #bug-reports). English, Italia
 ## More from Cedar Scripts
 **Want players to make the music themselves? Free:** [cdr_busking](https://github.com/z27mohammed/cdr_busking), street busking with a rhythm game. **[Play it in your browser](https://z27mohammed.github.io/cedar-demos/busking/)**
 
-**Want bands on your streets?** [Busking Pro](https://cedarscripts.gumroad.com/l/cdr-busking-pro) (€7.99) adds bands, six hand-made songs, player levels and a leaderboard. For a whole street of things to do: [Cedar Arcade](https://cedarscripts.gumroad.com/l/cdr-arcade) (€24.99), eight original games on cabinets. **[Play two of them](https://z27mohammed.github.io/cedar-demos/arcade/)** · [Activity Pack](https://cedarscripts.gumroad.com/l/cdr-activity-pack), both and two jobs, €49.99.
+**Want bands on your streets?** [Busking Pro](https://cedarscripts.gumroad.com/l/cdr-busking-pro) (€7.99) adds bands, six hand-made songs, player levels and a leaderboard. For a whole street of things to do: [Cedar Arcade](https://cedar-scripts.tebex.store/package/7930388) (€24.99 plus VAT), eight original games on cabinets. **[Play two of them](https://z27mohammed.github.io/cedar-demos/arcade/)** · [Activity Pack](https://cedarscripts.gumroad.com/l/cdr-activity-pack), both and two jobs, €49.99.
 
 - **Free:** [cdr_chess](https://github.com/z27mohammed/cdr_chess), chess at a table, others can watch live. **[Play it in your browser](https://z27mohammed.github.io/cedar-demos/chess/)**
 - **Free:** [cdr_chat](https://github.com/z27mohammed/cdr_chat), a chat theme with three looks and /me /do /ooc. **[Try it in your browser](https://z27mohammed.github.io/cedar-demos/chat/)**
